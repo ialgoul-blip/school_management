@@ -2,7 +2,10 @@
 
 ## School Management System
 
+## إعداد الطالب: سعد ناصر سعد الغزاوي
+
 ---
+## رابط الجيت هب  https://github.com/ialgoul-blip/school_management/upload
 
 ## 📝 وصف المشروع
 
